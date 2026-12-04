@@ -54,21 +54,21 @@ This curated list contains 40 awesome open-source projects with a total of 1.2M 
 
 _Answer calls, qualify leads, and book jobs 24/7 with voice AI._
 
-<details><summary><b><a href="https://pipecat.ai">Pipecat</a></b> (🥇36 ·  ⭐ 18K · 📉) - Open Source framework for voice agents, multimodal apps, and realtime AI... <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code> <code>📞 phone</code></summary>
+<details><summary><b><a href="https://pipecat.ai">Pipecat</a></b> (🥇30 ·  ⭐ 18K · 📉) - Open Source framework for voice agents, multimodal apps, and realtime AI... <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code> <code>📞 phone</code></summary>
 
 - [GitHub](https://github.com/pipecat-ai/pipecat) (👨‍💻 460 · 🔀 3.2K · 📋 1.5K - 10% open · ⏱️ 03.12.2026):
 
 	```
 	git clone https://github.com/pipecat-ai/pipecat
 	```
-- [PyPi](https://pypi.org/project/pipecat-ai) (📥 1.7M / month):
+- [PyPi](https://pypi.org/project/pipecat-ai):
 	```
 	pip install pipecat-ai
 	```
 </details>
-<details><summary><b><a href="https://docs.livekit.io/agents">LiveKit Agents</a></b> (🥈28 ·  ⭐ 15K · 📉) - A framework for building realtime voice AI agents. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code>📞 phone</code></summary>
+<details><summary><b><a href="https://docs.livekit.io/agents">LiveKit Agents</a></b> (🥈28 ·  ⭐ 15K) - A framework for building realtime voice AI agents. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code>📞 phone</code></summary>
 
-- [GitHub](https://github.com/livekit/agents) (👨‍💻 650 · 🔀 3.4K · 📥 1.1K · 📋 2.4K - 10% open · ⏱️ 03.12.2026):
+- [GitHub](https://github.com/livekit/agents) (👨‍💻 650 · 🔀 3.4K · 📥 1.1K · 📋 2.4K - 10% open · ⏱️ 04.12.2026):
 
 	```
 	git clone https://github.com/livekit/agents
@@ -78,9 +78,9 @@ _Answer calls, qualify leads, and book jobs 24/7 with voice AI._
 	pip install livekit-agents
 	```
 </details>
-<details><summary><b><a href="https://app.dograh.com">Dograh</a></b> (🥈25 ·  ⭐ 6.3K · 📈) - Open source voice AI platform. Self-hosted alternative to Vapi and Retell. On.. <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code> <code>📞 phone</code> <code>self-hosted</code></summary>
+<details><summary><b><a href="https://app.dograh.com">Dograh</a></b> (🥈25 ·  ⭐ 6.3K) - Open source voice AI platform. Self-hosted alternative to Vapi and Retell. On.. <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code> <code>📞 phone</code> <code>self-hosted</code></summary>
 
-- [GitHub](https://github.com/dograh-hq/dograh) (👨‍💻 81 · 🔀 1.6K · 📦 21 · 📋 210 - 27% open · ⏱️ 03.12.2026):
+- [GitHub](https://github.com/dograh-hq/dograh) (👨‍💻 81 · 🔀 1.6K · 📦 21 · 📋 210 - 27% open · ⏱️ 04.12.2026):
 
 	```
 	git clone https://github.com/dograh-hq/dograh
@@ -88,20 +88,20 @@ _Answer calls, qualify leads, and book jobs 24/7 with voice AI._
 </details>
 <details><summary><b><a href="https://www.bolna.ai">Bolna</a></b> (🥉21 ·  ⭐ 840) - Conversational voice AI agents. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>📞 phone</code></summary>
 
-- [GitHub](https://github.com/bolna-ai/bolna) (👨‍💻 42 · 🔀 420 · 📋 140 - 53% open · ⏱️ 03.12.2026):
+- [GitHub](https://github.com/bolna-ai/bolna) (👨‍💻 43 · 🔀 420 · 📋 140 - 53% open · ⏱️ 04.12.2026):
 
 	```
 	git clone https://github.com/bolna-ai/bolna
 	```
 </details>
-<details><summary><b><a href="https://vocode.dev">Vocode</a></b> (🥉20 ·  ⭐ 3.8K · 💀) - Build voice-based LLM agents. Modular + open source. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>📞 phone</code></summary>
+<details><summary><b><a href="https://vocode.dev">Vocode</a></b> (🥉18 ·  ⭐ 3.8K · 💀) - Build voice-based LLM agents. Modular + open source. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>📞 phone</code></summary>
 
 - [GitHub](https://github.com/vocodedev/vocode-core) (👨‍💻 59 · 🔀 640 · 📋 190 - 0% open · ⏱️ 15.11.2024):
 
 	```
 	git clone https://github.com/vocodedev/vocode-core
 	```
-- [PyPi](https://pypi.org/project/vocode) (📥 830 / month):
+- [PyPi](https://pypi.org/project/vocode):
 	```
 	pip install vocode
 	```
@@ -152,7 +152,7 @@ _Chat widgets, shared inboxes, and lead-capture bots for your website, SMS, and 
 </details>
 <details><summary><b><a href="https://www.chatwoot.com/help-center">Chatwoot</a></b> (🥉27 ·  ⭐ 41K) - Open-source live-chat, email support, omni-channel desk. An alternative to.. <code>❗Unlicensed</code> <code>self-hosted</code> <code>no-code</code></summary>
 
-- [GitHub](https://github.com/chatwoot/chatwoot) (👨‍💻 410 · 🔀 9.6K · 📋 6.1K - 17% open · ⏱️ 03.12.2026):
+- [GitHub](https://github.com/chatwoot/chatwoot) (👨‍💻 410 · 🔀 9.6K · 📋 6.1K - 17% open · ⏱️ 04.12.2026):
 
 	```
 	git clone https://github.com/chatwoot/chatwoot
@@ -184,7 +184,7 @@ _Glue tools together: missed-call text-back, review requests, lead routing._
 
 <details><summary><b><a href="https://n8n.io">n8n</a></b> (🥇43 ·  ⭐ 210K) - Fair-code workflow automation platform with native AI capabilities. Combine.. <code>❗Unlicensed</code> <code>self-hosted</code> <code>no-code</code> <code>🔒 source-available</code></summary>
 
-- [GitHub](https://github.com/n8n-io/n8n) (👨‍💻 900 · 🔀 61K · 📥 6.4K · 📦 1.2K · 📋 11K - 2% open · ⏱️ 03.12.2026):
+- [GitHub](https://github.com/n8n-io/n8n) (👨‍💻 900 · 🔀 61K · 📥 6.5K · 📦 1.2K · 📋 11K - 2% open · ⏱️ 04.12.2026):
 
 	```
 	git clone https://github.com/n8n-io/n8n
@@ -194,9 +194,9 @@ _Glue tools together: missed-call text-back, review requests, lead routing._
 	npm install n8n
 	```
 </details>
-<details><summary><b><a href="https://dify.ai">Dify</a></b> (🥉39 ·  ⭐ 160K · 📈) - Build Agentic workflows, RAG pipelines, with rich AI model and tool support on.. <code>❗Unlicensed</code> <code>self-hosted</code> <code>no-code</code> <code>🔒 source-available</code></summary>
+<details><summary><b><a href="https://dify.ai">Dify</a></b> (🥉39 ·  ⭐ 160K) - Build Agentic workflows, RAG pipelines, with rich AI model and tool support on.. <code>❗Unlicensed</code> <code>self-hosted</code> <code>no-code</code> <code>🔒 source-available</code></summary>
 
-- [GitHub](https://github.com/langgenius/dify) (👨‍💻 1.7K · 🔀 25K · 📥 35K · 📦 720 · 📋 20K - 3% open · ⏱️ 03.12.2026):
+- [GitHub](https://github.com/langgenius/dify) (👨‍💻 1.7K · 🔀 25K · 📥 35K · 📦 720 · 📋 20K - 3% open · ⏱️ 04.12.2026):
 
 	```
 	git clone https://github.com/langgenius/dify
@@ -236,7 +236,7 @@ _Online booking and customer/lead management._
 </details>
 <details><summary><b><a href="https://www.espocrm.com">EspoCRM</a></b> (🥉28 ·  ⭐ 3.7K) - EspoCRM Open Source CRM Application. <code><a href="http://bit.ly/3pwmjO5">❗️AGPL-3.0</a></code> <code>self-hosted</code></summary>
 
-- [GitHub](https://github.com/espocrm/espocrm) (👨‍💻 71 · 🔀 1.1K · 📥 63K · 📋 3.1K - 1% open · ⏱️ 01.12.2026):
+- [GitHub](https://github.com/espocrm/espocrm) (👨‍💻 71 · 🔀 1.1K · 📥 63K · 📋 3.1K - 1% open · ⏱️ 04.12.2026):
 
 	```
 	git clone https://github.com/espocrm/espocrm
@@ -290,7 +290,7 @@ _Quotes, invoices, payments, and job dispatch._
 	git clone https://github.com/InvoiceShelf/InvoiceShelf
 	```
 </details>
-<details><summary><b><a href="https://cloud.idurarapp.com">IDURAR ERP CRM</a></b> (🥉23 ·  ⭐ 9K · 📈) - Free Open Source ERP CRM Software Accounting Invoicing | Node.Js React. <code><a href="http://bit.ly/3pwmjO5">❗️AGPL-3.0</a></code> <code>self-hosted</code></summary>
+<details><summary><b><a href="https://cloud.idurarapp.com">IDURAR ERP CRM</a></b> (🥉23 ·  ⭐ 9K) - Free Open Source ERP CRM Software Accounting Invoicing | Node.Js React. <code><a href="http://bit.ly/3pwmjO5">❗️AGPL-3.0</a></code> <code>self-hosted</code></summary>
 
 - [GitHub](https://github.com/idurar/idurar-erp-crm) (👨‍💻 93 · 🔀 3.1K · 📋 540 - 44% open · ⏱️ 29.11.2026):
 
@@ -328,7 +328,7 @@ _Rank tracking, technical audits, and Google Maps/review research._
 </details>
 <details><summary><b><a href="https://unlighthouse.dev">Unlighthouse</a></b> (🥈30 ·  ⭐ 5K) - Run Google Lighthouse on your entire site. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/harlan-zw/unlighthouse) (👨‍💻 29 · 🔀 180 · 📦 380 · 📋 240 - 9% open · ⏱️ 21.11.2026):
+- [GitHub](https://github.com/harlan-zw/unlighthouse) (👨‍💻 29 · 🔀 180 · 📦 380 · 📋 240 - 9% open · ⏱️ 04.12.2026):
 
 	```
 	git clone https://github.com/harlan-zw/unlighthouse
@@ -340,13 +340,13 @@ _Rank tracking, technical audits, and Google Maps/review research._
 </details>
 <details><summary><b><a href="https://claude-seo.md">Claude SEO</a></b> (🥈26 ·  ⭐ 35K) - Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/AgriciDaniel/claude-seo) (👨‍💻 54 · 🔀 4.3K · 📥 2K · 📋 140 - 12% open · ⏱️ 01.12.2026):
+- [GitHub](https://github.com/AgriciDaniel/claude-seo) (👨‍💻 54 · 🔀 4.3K · 📥 2K · 📋 140 - 13% open · ⏱️ 01.12.2026):
 
 	```
 	git clone https://github.com/AgriciDaniel/claude-seo
 	```
 </details>
-<details><summary><b><a href="https://github.com/gosom/google-maps-scraper">Google Maps Scraper</a></b> (🥉25 ·  ⭐ 8.6K · 📈) - scrape data from Google Maps. Extracts data such as the name, address, phone.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/gosom/google-maps-scraper">Google Maps Scraper</a></b> (🥉25 ·  ⭐ 8.6K) - scrape data from Google Maps. Extracts data such as the name, address, phone.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
 - [GitHub](https://github.com/gosom/google-maps-scraper) (👨‍💻 28 · 🔀 1.3K · 📥 48K · 📋 180 - 32% open · ⏱️ 28.11.2026):
 
@@ -414,14 +414,14 @@ _Measure traffic and conversions, and turn recorded calls into text and insights
 	git clone https://github.com/plausible/analytics
 	```
 </details>
-<details><summary><b><a href="https://github.com/openai/whisper">Whisper</a></b> (🥉21 ·  ⭐ 110K · 📉) - Robust speech recognition via large-scale weak supervision. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/openai/whisper">Whisper</a></b> (🥉28 ·  ⭐ 110K · 📈) - Robust speech recognition via large-scale weak supervision. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
 - [GitHub](https://github.com/openai/whisper) (👨‍💻 84 · 🔀 14K · 📦 24 · ⏱️ 31.08.2026):
 
 	```
 	git clone https://github.com/openai/whisper
 	```
-- [PyPi](https://pypi.org/project/openai-whisper):
+- [PyPi](https://pypi.org/project/openai-whisper) (📥 6.8M / month):
 	```
 	pip install openai-whisper
 	```
@@ -444,15 +444,15 @@ _Newsletters, social scheduling, and marketing automation._
 </details>
 <details><summary><b><a href="https://listmonk.app">listmonk</a></b> (🥈32 ·  ⭐ 25K) - High performance, self-hosted, newsletter and mailing list manager with a.. <code><a href="http://bit.ly/3pwmjO5">❗️AGPL-3.0</a></code> <code>self-hosted</code></summary>
 
-- [GitHub](https://github.com/knadh/listmonk) (👨‍💻 310 · 🔀 2.8K · 📥 180K · 📦 32 · 📋 2.3K - 2% open · ⏱️ 01.12.2026):
+- [GitHub](https://github.com/knadh/listmonk) (👨‍💻 310 · 🔀 2.8K · 📥 180K · 📦 32 · 📋 2.3K - 2% open · ⏱️ 04.12.2026):
 
 	```
 	git clone https://github.com/knadh/listmonk
 	```
 </details>
-<details><summary><b><a href="https://postiz.com">Postiz</a></b> (🥉27 ·  ⭐ 43K · 📈) - The ultimate agentic social media scheduling tool. <code><a href="http://bit.ly/3pwmjO5">❗️AGPL-3.0</a></code> <code>self-hosted</code></summary>
+<details><summary><b><a href="https://postiz.com">Postiz</a></b> (🥉27 ·  ⭐ 43K) - The ultimate agentic social media scheduling tool. <code><a href="http://bit.ly/3pwmjO5">❗️AGPL-3.0</a></code> <code>self-hosted</code></summary>
 
-- [GitHub](https://github.com/gitroomhq/postiz-app) (👨‍💻 76 · 🔀 8.2K · 📋 910 - 15% open · ⏱️ 03.12.2026):
+- [GitHub](https://github.com/gitroomhq/postiz-app) (👨‍💻 76 · 🔀 8.2K · 📋 920 - 15% open · ⏱️ 04.12.2026):
 
 	```
 	git clone https://github.com/gitroomhq/postiz-app
